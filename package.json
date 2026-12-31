@@ -1,0 +1,23 @@
+{
+  "name": "assignment_7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "artists.js",
+  "scripts": {
+    "start": "node artists.js,",
+    "dev": "nodemon artists.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.21.1",
+    "cheerio": "^1.2.0",
+    "express": "^5.3.0",
+    "nodemailer": "^10.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
